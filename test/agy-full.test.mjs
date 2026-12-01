@@ -165,7 +165,15 @@ describe('Steelmoth Full Antigravity Support', () => {
 
     const m = await (await fetch(`http://127.0.0.1:${port}/plugin.json`)).json();
     assert.equal(m.id, PLUGIN_MANIFEST.id);
+    assert.equal(m.name, 'Full Antigravity Support');
     assert.equal(m.capabilities.acpBridge, '/acp');
+
+    const notif = await fetch(`http://127.0.0.1:${port}/mcp`, {
+      method: 'POST',
+      headers: { Authorization: 'Bearer fullsecret', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ jsonrpc: '2.0', method: 'notifications/initialized' }),
+    });
+    assert.equal(notif.status, 202);
 
     const res = await fetch(`http://127.0.0.1:${port}/acp/turn`, {
       method: 'POST',

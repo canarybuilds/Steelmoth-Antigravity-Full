@@ -6,7 +6,7 @@ import crypto from 'node:crypto';
 export const PLUGIN_MANIFEST = {
   schemaVersion: 1,
   id: 'steelmoth-antigravity-full',
-  name: 'Steelmoth Full Antigravity Support',
+  name: 'Full Antigravity Support',
   version: '0.1.0',
   description: 'Direct interactive Google Antigravity ACP chat runtime running inside your Agent VM with selective per-app sharing.',
   category: 'agents',
