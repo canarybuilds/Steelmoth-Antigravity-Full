@@ -1,5 +1,5 @@
 /**
- * Pure core helpers for Steelmoth Full Antigravity Support (Official Plugin #4).
+ * Pure core helpers for Steelmoth Full Antigravity Support.
  */
 import crypto from 'node:crypto';
 

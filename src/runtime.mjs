@@ -1,6 +1,6 @@
 /**
  * Warm single-worker `agy acp --stdio --sandbox` session manager for
- * Steelmoth Full Antigravity Support (Official Plugin #4).
+ * Steelmoth Full Antigravity Support.
  *
  * Key invariants:
  *   - Reuses warm `sessionId` across turns to preserve ~30k-token prompt cache (~95%+ cache hits).

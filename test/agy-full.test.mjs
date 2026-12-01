@@ -88,7 +88,7 @@ rl.on('line', (line) => {
   return script;
 }
 
-describe('Steelmoth Full Antigravity Support (Official Plugin #4)', () => {
+describe('Steelmoth Full Antigravity Support', () => {
   test('builds minimal mcpServers only when bridge is toggled on and blocks non-Gemini models', () => {
     assert.deepEqual(buildSessionMcpServers(undefined), []);
     const servers = buildSessionMcpServers({ url: 'http://127.0.0.1:8787/api/google/bridge/mcp', bearerToken: 'tok123' });

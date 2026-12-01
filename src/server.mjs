@@ -1,5 +1,5 @@
 /**
- * Steelmoth Full Antigravity Support HTTP server (Official Plugin #4, default 127.0.0.1:8097).
+ * Steelmoth Full Antigravity Support HTTP server (default 127.0.0.1:8097).
  * Endpoints:
  *   GET  /plugin.json : Steelmoth Runtime Plugin manifest
  *   GET  /health      : Awake/sleeping status, RSS MB, Google tier, active session count
